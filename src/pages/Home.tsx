@@ -8,6 +8,7 @@ import {
   ChevronRight,
   CircleAlert,
   ClipboardCheck,
+  Eye,
   Languages,
   ListChecks,
   Play,
@@ -64,12 +65,13 @@ interface OptionProps {
   textZh: string
   languageMode: LanguageMode
   selected?: AnswerLetter
+  revealed?: boolean
   correct: AnswerLetter
   onSelect: (letter: AnswerLetter) => void
 }
 
-function OptionButton({ letter, text, textZh, languageMode, selected, correct, onSelect }: OptionProps) {
-  const answered = Boolean(selected)
+function OptionButton({ letter, text, textZh, languageMode, selected, revealed = false, correct, onSelect }: OptionProps) {
+  const answered = Boolean(selected) || revealed
   const isSelected = selected === letter
   const isCorrect = answered && letter === correct
   const isWrong = answered && isSelected && letter !== correct
@@ -143,6 +145,7 @@ export default function Home() {
   const [languageMode, setLanguageMode] = useState<LanguageMode>(readLanguageMode)
   const [sessionQuestions, setSessionQuestions] = useState<Question[]>([])
   const [sessionAnswers, setSessionAnswers] = useState<Record<number, AnswerLetter>>({})
+  const [sessionRevealed, setSessionRevealed] = useState<Record<number, boolean>>({})
   const [currentIndex, setCurrentIndex] = useState(0)
   const [sessionLabel, setSessionLabel] = useState('全部题目')
 
@@ -174,6 +177,7 @@ export default function Home() {
   const beginSession = useCallback((questions: Question[], nextMode: QuizMode, label: string) => {
     setSessionQuestions(orderQuestions(questions, nextMode))
     setSessionAnswers({})
+    setSessionRevealed({})
     setCurrentIndex(0)
     setSessionLabel(label)
     setView('practice')
@@ -205,26 +209,32 @@ export default function Home() {
 
   const currentQuestion = sessionQuestions[currentIndex]
   const currentAnswer = currentQuestion ? sessionAnswers[currentQuestion.number] : undefined
+  const currentRevealed = currentQuestion ? Boolean(sessionRevealed[currentQuestion.number]) : false
 
   const answerQuestion = useCallback((letter: AnswerLetter) => {
-    if (!currentQuestion || sessionAnswers[currentQuestion.number]) return
+    if (!currentQuestion || sessionAnswers[currentQuestion.number] || sessionRevealed[currentQuestion.number]) return
     const status = letter === currentQuestion.answer ? 'correct' : 'wrong'
     setSessionAnswers((previous) => ({ ...previous, [currentQuestion.number]: letter }))
     setHistory((previous) => ({
       ...previous,
       [currentQuestion.number]: { answer: letter, status },
     }))
+  }, [currentQuestion, sessionAnswers, sessionRevealed])
+
+  const revealAnswer = useCallback(() => {
+    if (!currentQuestion || sessionAnswers[currentQuestion.number]) return
+    setSessionRevealed((previous) => ({ ...previous, [currentQuestion.number]: true }))
   }, [currentQuestion, sessionAnswers])
 
   const goNext = useCallback(() => {
-    if (!currentQuestion || !sessionAnswers[currentQuestion.number]) return
+    if (!currentQuestion || (!sessionAnswers[currentQuestion.number] && !sessionRevealed[currentQuestion.number])) return
     if (currentIndex >= sessionQuestions.length - 1) {
       setView('result')
       window.scrollTo({ top: 0, behavior: 'auto' })
     } else {
       setCurrentIndex((index) => index + 1)
     }
-  }, [currentIndex, currentQuestion, sessionAnswers, sessionQuestions.length])
+  }, [currentIndex, currentQuestion, sessionAnswers, sessionQuestions.length, sessionRevealed])
 
   useEffect(() => {
     const handleKey = (event: KeyboardEvent) => {
@@ -232,17 +242,17 @@ export default function Home() {
       const target = event.target as HTMLElement
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return
       const letter = event.key.toUpperCase() as AnswerLetter
-      if (LETTERS.includes(letter) && !currentAnswer) {
+      if (LETTERS.includes(letter) && !currentAnswer && !currentRevealed) {
         event.preventDefault()
         answerQuestion(letter)
-      } else if (event.key === 'Enter' && currentAnswer) {
+      } else if (event.key === 'Enter' && (currentAnswer || currentRevealed)) {
         event.preventDefault()
         goNext()
       }
     }
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
-  }, [answerQuestion, currentAnswer, currentQuestion, goNext, view])
+  }, [answerQuestion, currentAnswer, currentQuestion, currentRevealed, goNext, view])
 
   const answeredCount = Object.keys(history).length
   const correctCount = Object.values(history).filter((item) => item.status === 'correct').length
@@ -293,7 +303,7 @@ export default function Home() {
     <div className="question-palette">
       {sessionQuestions.map((item, index) => {
         const answer = sessionAnswers[item.number]
-        const status = answer ? (answer === item.answer ? 'correct' : 'wrong') : 'unanswered'
+        const status = answer ? (answer === item.answer ? 'correct' : 'wrong') : sessionRevealed[item.number] ? 'revealed' : 'unanswered'
         return (
           <button
             type="button"
@@ -303,7 +313,7 @@ export default function Home() {
               setCurrentIndex(index)
               setView('practice')
             }}
-            aria-label={`本组第 ${index + 1} 题，原题号 ${item.number}，${status === 'correct' ? '答对' : status === 'wrong' ? '答错' : '未作答'}`}
+            aria-label={`本组第 ${index + 1} 题，原题号 ${item.number}，${status === 'correct' ? '答对' : status === 'wrong' ? '答错' : status === 'revealed' ? '已看答案' : '未作答'}`}
             aria-current={index === currentIndex ? 'step' : undefined}
           >
             {index + 1}
@@ -411,17 +421,30 @@ export default function Home() {
                       textZh={currentQuestion.optionsZh[letter]}
                       languageMode={languageMode}
                       selected={currentAnswer}
+                      revealed={currentRevealed}
                       correct={currentQuestion.answer}
                       onSelect={answerQuestion}
                     />
                   ))}
                 </div>
 
-                {currentAnswer && (
-                  <div className={`answer-feedback ${currentAnswer === currentQuestion.answer ? 'feedback-correct' : 'feedback-wrong'}`} role="status" aria-live="polite" data-testid="answer-feedback">
+                {!currentAnswer && !currentRevealed && (
+                  <button
+                    type="button"
+                    className="text-button reveal-answer-button"
+                    onClick={revealAnswer}
+                    title="直接显示正确答案和解析，不计入对错统计"
+                    data-testid="reveal-answer"
+                  >
+                    <Eye size={17} />不会？查看答案
+                  </button>
+                )}
+
+                {(currentAnswer || currentRevealed) && (
+                  <div className={`answer-feedback ${!currentAnswer && currentRevealed ? 'feedback-revealed' : currentAnswer === currentQuestion.answer ? 'feedback-correct' : 'feedback-wrong'}`} role="status" aria-live="polite" data-testid="answer-feedback">
                     <div className="feedback-heading">
-                      {currentAnswer === currentQuestion.answer ? <Check size={21} /> : <X size={21} />}
-                      <strong>{currentAnswer === currentQuestion.answer ? '回答正确' : `回答错误，正确答案是 ${currentQuestion.answer}`}</strong>
+                      {!currentAnswer && currentRevealed ? <Eye size={21} /> : currentAnswer === currentQuestion.answer ? <Check size={21} /> : <X size={21} />}
+                      <strong>{!currentAnswer && currentRevealed ? `正确答案：${currentQuestion.answer}` : currentAnswer === currentQuestion.answer ? '回答正确' : `回答错误，正确答案是 ${currentQuestion.answer}`}</strong>
                     </div>
                     <p className="correct-answer">
                       <b>{currentQuestion.answer}. </b>
@@ -440,7 +463,7 @@ export default function Home() {
                     <ChevronLeft size={18} />上一题
                   </button>
                   <span className="keyboard-hint">A–D 作答 · Enter 下一题</span>
-                  <button type="button" className="primary-button" onClick={goNext} disabled={!currentAnswer} data-testid="next-question">
+                  <button type="button" className="primary-button" onClick={goNext} disabled={!currentAnswer && !currentRevealed} data-testid="next-question">
                     {currentIndex === sessionQuestions.length - 1 ? '查看结果' : '下一题'}<ChevronRight size={18} />
                   </button>
                 </div>
