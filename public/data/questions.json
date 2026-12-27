@@ -1,0 +1,1395 @@
+{
+  "title": "Business Management and Operations 中英对照选择题题库",
+  "subtitle": "英文原题 · 中文翻译 · 答案 · 中文解析",
+  "source": "Business_Management_Exam_Review_Student.pdf",
+  "questionCount": 59,
+  "units": [
+    {
+      "id": 1,
+      "title": "Business Fundamentals and Productivity",
+      "zhTitle": "企业基础与生产率",
+      "start": 1,
+      "end": 12
+    },
+    {
+      "id": 2,
+      "title": "Capacity Planning and Location Decisions",
+      "zhTitle": "产能规划与选址决策",
+      "start": 13,
+      "end": 30
+    },
+    {
+      "id": 3,
+      "title": "Project Management",
+      "zhTitle": "项目管理",
+      "start": 31,
+      "end": 45
+    },
+    {
+      "id": 4,
+      "title": "Inventory Management",
+      "zhTitle": "库存管理",
+      "start": 46,
+      "end": 59
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "question": "Which statement best defines a firm in this course?",
+      "options": {
+        "A": "An organization whose main objective is to minimize production costs.",
+        "B": "An organization that combines resources to produce goods or services that customers value.",
+        "C": "A production facility that transforms raw materials into physical products.",
+        "D": "An organization that coordinates only financial and human resources."
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "An organization that combines resources to produce goods or services that customers value.",
+      "explanation": "企业的核心是利用各种资源创造顾客价值。A 降低成本只是手段；C 忽略服务型企业；D 忽略材料、设备等其他资源。",
+      "referenceQuestion": 1,
+      "questionZh": "哪项表述最能定义本课程中的企业？",
+      "optionsZh": {
+        "A": "主要目标是使生产成本最小化的组织。",
+        "B": "将各种资源组合起来，生产顾客重视的商品或服务的组织。",
+        "C": "将原材料转化为实体产品的生产设施。",
+        "D": "仅协调财务资源和人力资源的组织。"
+      },
+      "answerTextZh": "将各种资源组合起来，生产顾客重视的商品或服务的组织。"
+    },
+    {
+      "number": 2,
+      "question": "Which business function is primarily responsible for transforming inputs into outputs?",
+      "options": {
+        "A": "Marketing",
+        "B": "Finance",
+        "C": "Operations",
+        "D": "Human Resources"
+      },
+      "unit": 1,
+      "answer": "C",
+      "answerText": "Operations",
+      "explanation": "运营负责组织并管理投入到商品或服务的转化过程。A 主要创造需求；B 获取与管理资金；D 管理人员。",
+      "referenceQuestion": 2,
+      "questionZh": "哪个业务职能主要负责将投入转化为产出？",
+      "optionsZh": {
+        "A": "市场营销",
+        "B": "财务",
+        "C": "运营",
+        "D": "人力资源"
+      },
+      "answerTextZh": "运营"
+    },
+    {
+      "number": 3,
+      "question": "Which statement best distinguishes production from Operations Management?",
+      "options": {
+        "A": "Production concerns physical goods, while Operations Management concerns services.",
+        "B": "Production is the transformation itself; Operations Management designs, organizes, operates, and controls that transformation.",
+        "C": "Production focuses on costs, while Operations Management focuses on quality.",
+        "D": "Production is strategic, while Operations Management is exclusively operational."
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "Production is the transformation itself; Operations Management designs, organizes, operates, and controls that transformation.",
+      "explanation": "生产是资源转化活动，运营管理是对此活动进行管理。A、C 将两者错误地按商品/服务或成本/质量割裂；D忽略流程、产能和选址等长期战略决策。",
+      "referenceQuestion": 3,
+      "questionZh": "哪项表述最能区分“生产”与“运营管理”？",
+      "optionsZh": {
+        "A": "生产涉及实体商品，而运营管理涉及服务。",
+        "B": "生产是转化过程本身；运营管理负责对该转化过程进行设计、组织、运行和控制。",
+        "C": "生产关注成本，而运营管理关注质量。",
+        "D": "生产属于战略层面，而运营管理仅属于操作层面。"
+      },
+      "answerTextZh": "生产是转化过程本身；运营管理负责对该转化过程进行设计、组织、运行和控制。"
+    },
+    {
+      "number": 4,
+      "question": "A process uses very few resources but produces something customers no longer want. Which statement is correct?",
+      "options": {
+        "A": "The process is effective but inefficient.",
+        "B": "The process is both effective and efficient.",
+        "C": "The process is efficient but not effective.",
+        "D": "The process is neither efficient nor productive."
+      },
+      "unit": 1,
+      "answer": "C",
+      "answerText": "The process is efficient but not effective.",
+      "explanation": "Efficiency 指正确地做事、节约资源；Effectiveness 指做正确的事、实现目标。此流程节省资源却没有满足需求。A、B 误判了有效性，D 误判了效率。",
+      "referenceQuestion": 4,
+      "questionZh": "某流程使用了很少的资源，却生产出顾客不再需要的产品。哪项表述正确？",
+      "optionsZh": {
+        "A": "该流程有效，但效率低。",
+        "B": "该流程既有效又高效。",
+        "C": "该流程高效，但无效。",
+        "D": "该流程既无效率，也无生产率。"
+      },
+      "answerTextZh": "该流程高效，但无效。"
+    },
+    {
+      "number": 5,
+      "question": "Which process strategy is most consistent with low volume and high variety?",
+      "options": {
+        "A": "Product focus",
+        "B": "Repetitive focus",
+        "C": "Mass customization",
+        "D": "Process focus"
+      },
+      "unit": 1,
+      "answer": "D",
+      "answerText": "Process focus",
+      "explanation": "Process focus 使用柔性通用设备，适合少量多品种。A 适合高产量低品种；B 依靠模块化重复生产；C 同时追求高产量和高品种。",
+      "referenceQuestion": 5,
+      "questionZh": "哪种流程战略最适合低产量、高品种的生产？",
+      "optionsZh": {
+        "A": "产品导向",
+        "B": "重复导向",
+        "C": "大规模定制",
+        "D": "流程导向"
+      },
+      "answerTextZh": "流程导向"
+    },
+    {
+      "number": 6,
+      "question": "Why can an automated process become preferable as production volume increases?",
+      "options": {
+        "A": "Because automation always eliminates fixed costs.",
+        "B": "Because its higher fixed cost can be spread over more units while its variable cost per unit is often lower.",
+        "C": "Because automated processes always offer greater product variety.",
+        "D": "Because variable costs increase more rapidly in automated systems."
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "Because its higher fixed cost can be spread over more units while its variable cost per unit is often lower.",
+      "explanation": "自动化往往高固定成本、低单位变动成本；高产量下变动成本节省可抵消固定投入。A 错在固定成本不会消失；C 忽略柔性；D 方向相反。",
+      "referenceQuestion": 8,
+      "questionZh": "为什么随着产量增加，自动化流程可能变得更可取？",
+      "optionsZh": {
+        "A": "因为自动化总能消除固定成本。",
+        "B": "因为其较高的固定成本可以分摊到更多产品上，而单位变动成本通常较低。",
+        "C": "因为自动化流程总能提供更多产品品种。",
+        "D": "因为自动化系统中的变动成本增长得更快。"
+      },
+      "answerTextZh": "因为其较高的固定成本可以分摊到更多产品上，而单位变动成本通常较低。"
+    },
+    {
+      "number": 7,
+      "question": "At the crossover point between two process alternatives, what must be true?",
+      "options": {
+        "A": "Their fixed costs are equal.",
+        "B": "Their variable costs per unit are equal.",
+        "C": "Their total costs are equal.",
+        "D": "Their production volumes are maximized."
+      },
+      "unit": 1,
+      "answer": "C",
+      "answerText": "Their total costs are equal.",
+      "explanation": "交叉点是两条总成本曲线相交的产量。A、B 各成本分量不必相等；D 与最大产能无关。",
+      "referenceQuestion": 9,
+      "questionZh": "在两个流程方案的交叉点上，必然满足什么条件？",
+      "optionsZh": {
+        "A": "两者的固定成本相等。",
+        "B": "两者的单位变动成本相等。",
+        "C": "两者的总成本相等。",
+        "D": "两者的产量均达到最大。"
+      },
+      "answerTextZh": "两者的总成本相等。"
+    },
+    {
+      "number": 8,
+      "question": "Why are monetary values often used when calculating multifactor productivity?",
+      "options": {
+        "A": "Because monetary values automatically eliminate inflation.",
+        "B": "Because different inputs have different physical units, and monetary values provide a common unit for aggregation.",
+        "C": "Because multifactor productivity can only be calculated for service firms.",
+        "D": "Because monetary values ensure that input prices do not affect productivity."
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "Because different inputs have different physical units, and monetary values provide a common unit for aggregation.",
+      "explanation": "工时、公斤、千瓦时等无法直接相加。A、D 错在价格变化仍会影响货币生产率；C 错在制造业也可使用。",
+      "referenceQuestion": 16,
+      "questionZh": "计算多要素生产率时，为什么经常使用货币金额？",
+      "optionsZh": {
+        "A": "因为货币金额会自动消除通货膨胀。",
+        "B": "因为不同投入具有不同的实物单位，货币金额提供了便于加总的统一单位。",
+        "C": "因为多要素生产率只能用于服务企业。",
+        "D": "因为货币金额能确保投入价格不影响生产率。"
+      },
+      "answerTextZh": "因为不同投入具有不同的实物单位，货币金额提供了便于加总的统一单位。"
+    },
+    {
+      "number": 9,
+      "question": "Which productivity measure is most appropriate when labor, materials and energy all change at the same time?",
+      "options": {
+        "A": "Labor productivity",
+        "B": "Multifactor productivity",
+        "C": "Machine productivity",
+        "D": "Output volume"
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "Multifactor productivity",
+      "explanation": "人工、材料和能源同时变化时，单要素指标只能反映局部，多要素生产率可将多种投入统一折算为货币后综合衡量。A只考虑劳动；C仅考虑机器；D是产出规模，不是投入产出比。",
+      "referenceQuestion": 15,
+      "questionZh": "当人工、材料和能源同时发生变化时，最适合使用哪种生产率指标？",
+      "optionsZh": {
+        "A": "劳动生产率",
+        "B": "多要素生产率",
+        "C": "机器生产率",
+        "D": "产出量"
+      },
+      "answerTextZh": "多要素生产率"
+    },
+    {
+      "number": 10,
+      "question": "Below the crossover volume, which type of process is usually favored when it has the lower fixed cost?",
+      "options": {
+        "A": "The more automated, specialized process",
+        "B": "The flexible/manual process",
+        "C": "The process with the highest variable cost regardless of fixed cost",
+        "D": "The process with the largest capacity"
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "The flexible/manual process",
+      "explanation": "产量较小时尚不足以抵消自动化的高固定投入。A 通常适合交叉点以上；C 忽略固定成本；D 混淆成本与产能。",
+      "referenceQuestion": 10,
+      "questionZh": "低于交叉产量时，哪类流程通常会因固定成本较低而更有优势？",
+      "optionsZh": {
+        "A": "自动化程度更高的专用流程",
+        "B": "柔性／人工流程",
+        "C": "无论固定成本如何，单位变动成本最高的流程",
+        "D": "产能最大的流程"
+      },
+      "answerTextZh": "柔性／人工流程"
+    },
+    {
+      "number": 11,
+      "question": "If labor productivity rises after the firm invests heavily in new machinery, can we conclude that overall productivity necessarily increased?",
+      "options": {
+        "A": "Yes, because labor productivity measures total efficiency.",
+        "B": "Yes, provided output increased.",
+        "C": "No, because labor productivity may rise because the firm is using more capital.",
+        "D": "No, because machinery cannot affect productivity."
+      },
+      "unit": 1,
+      "answer": "C",
+      "answerText": "No, because labor productivity may rise because the firm is using more capital.",
+      "explanation": "机器可替代劳动，资本成本可能上升，需计算多要素生产率。A、B 结论均缺乏总投入依据；D 忽视机器对生产率的影响。",
+      "referenceQuestion": 17,
+      "questionZh": "企业大量投资新机器后，劳动生产率上升，能否据此断定整体生产率必然提高？",
+      "optionsZh": {
+        "A": "能，因为劳动生产率衡量的是总体效率。",
+        "B": "能，只要产出有所增加。",
+        "C": "不能，因为劳动生产率的上升可能源于企业使用了更多资本。",
+        "D": "不能，因为机器不可能影响生产率。"
+      },
+      "answerTextZh": "不能，因为劳动生产率的上升可能源于企业使用了更多资本。"
+    },
+    {
+      "number": 12,
+      "question": "Which sequence best describes the logic of Topic 1: create value, organize production, choose a process, and then measure performance?",
+      "options": {
+        "A": "Measure performance → choose a process → create value → organize production.",
+        "B": "Create value → organize production → choose a process → measure performance.",
+        "C": "Choose a process → measure performance → organize production → create value.",
+        "D": "Organize production → measure performance → create value → choose a process."
+      },
+      "unit": 1,
+      "answer": "B",
+      "answerText": "Create value → organize production → choose a process → measure performance.",
+      "explanation": "本单元逻辑是先明确企业通过运营创造顾客价值，再组织投入转化，选择适当的流程战略，最后用生产率衡量绩效。A、C、D均打乱这一先后关系。",
+      "referenceQuestion": 22,
+      "questionZh": "哪一顺序最符合第一单元的逻辑：创造价值、组织生产、选择流程，然后衡量绩效？",
+      "optionsZh": {
+        "A": "衡量绩效 → 选择流程 → 创造价值 → 组织生产。",
+        "B": "创造价值 → 组织生产 → 选择流程 → 衡量绩效。",
+        "C": "选择流程 → 衡量绩效 → 组织生产 → 创造价值。",
+        "D": "组织生产 → 衡量绩效 → 创造价值 → 选择流程。"
+      },
+      "answerTextZh": "创造价值 → 组织生产 → 选择流程 → 衡量绩效。"
+    },
+    {
+      "number": 13,
+      "question": "Which statement correctly describes effective capacity?",
+      "options": {
+        "A": "The maximum theoretical output under ideal conditions.",
+        "B": "The output actually produced during a given period.",
+        "C": "The output the firm expects to achieve under normal operating constraints.",
+        "D": "The minimum output required to cover fixed costs."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "The output the firm expects to achieve under normal operating constraints.",
+      "explanation": "有效产能考虑产品组合、维修、排程和质量要求。A 是设计产能；B 是实际产出；D 是盈亏平衡产量。",
+      "referenceQuestion": 24,
+      "questionZh": "哪项表述正确描述了有效产能？",
+      "optionsZh": {
+        "A": "理想条件下的最大理论产出。",
+        "B": "某一给定时期内实际生产的产出。",
+        "C": "企业在正常运营约束下预期能够实现的产出。",
+        "D": "覆盖固定成本所需的最低产出。"
+      },
+      "answerTextZh": "企业在正常运营约束下预期能够实现的产出。"
+    },
+    {
+      "number": 14,
+      "question": "Which statement about utilization and efficiency is correct?",
+      "options": {
+        "A": "Utilization compares actual output with effective capacity.",
+        "B": "Efficiency compares actual output with design capacity.",
+        "C": "Both utilization and efficiency compare actual output with design capacity.",
+        "D": "Utilization compares actual output with design capacity, while efficiency compares actual output with effective capacity."
+      },
+      "unit": 2,
+      "answer": "D",
+      "answerText": "Utilization compares actual output with design capacity, while efficiency compares actual output with effective capacity.",
+      "explanation": "两者分子均为实际产出，分母不同。A、B 将分母用反；C 忽略设计产能和有效产能的区别。",
+      "referenceQuestion": 23,
+      "questionZh": "关于产能利用率和效率，哪项表述正确？",
+      "optionsZh": {
+        "A": "利用率比较实际产出与有效产能。",
+        "B": "效率比较实际产出与设计产能。",
+        "C": "利用率和效率都比较实际产出与设计产能。",
+        "D": "利用率比较实际产出与设计产能，而效率比较实际产出与有效产能。"
+      },
+      "answerTextZh": "利用率比较实际产出与设计产能，而效率比较实际产出与有效产能。"
+    },
+    {
+      "number": 15,
+      "question": "A company expects future demand to be uncertain. Which capacity decision best reflects the idea of “Build for Change”?",
+      "options": {
+        "A": "Install the maximum possible capacity immediately to avoid any future shortage.",
+        "B": "Develop capacity in phases so that additional capacity can be added as market conditions evolve.",
+        "C": "Choose the technology with the highest theoretical capacity, regardless of expected demand.",
+        "D": "Delay all capacity investment until future demand is known with certainty."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "Develop capacity in phases so that additional capacity can be added as market conditions evolve.",
+      "explanation": "分阶段扩产使企业适应变化并避免过早承诺。A、C 可能导致产能闲置；D 等完全确定不现实，会错失时机。",
+      "referenceQuestion": 25,
+      "questionZh": "某公司预计未来需求存在不确定性。哪项产能决策最能体现“为变化而建”的理念？",
+      "optionsZh": {
+        "A": "立即安装最大可能的产能，以避免未来出现任何短缺。",
+        "B": "分阶段建设产能，以便随着市场状况变化增加产能。",
+        "C": "无论预期需求如何，都选择理论产能最高的技术。",
+        "D": "推迟所有产能投资，直到完全确定未来需求。"
+      },
+      "answerTextZh": "分阶段建设产能，以便随着市场状况变化增加产能。"
+    },
+    {
+      "number": 16,
+      "question": "When historical demand data for a new product are not available, what is the most appropriate approach for capacity planning?",
+      "options": {
+        "A": "Delay all capacity decisions until several years of sales data are available.",
+        "B": "Use comparable products and markets, adjust for relevant local conditions, and update the forecast as actual data become available.",
+        "C": "Install the maximum technically available capacity to avoid future shortages.",
+        "D": "Ignore demand forecasting and base capacity only on the available technology."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "Use comparable products and markets, adjust for relevant local conditions, and update the forecast as actual data become available.",
+      "explanation": "先类比再迭代校正。A 投资太晚；C 可能闲置；D 忽视需求是产能决策的基础。",
+      "referenceQuestion": 27,
+      "questionZh": "无法获得新产品的历史需求数据时，产能规划最合适的方法是什么？",
+      "optionsZh": {
+        "A": "推迟所有产能决策，直到获得数年的销售数据。",
+        "B": "参照类似产品和市场，针对相关本地条件进行调整，并在获得实际数据后更新预测。",
+        "C": "安装技术上可用的最大产能，以避免未来短缺。",
+        "D": "忽略需求预测，仅根据可用技术确定产能。"
+      },
+      "answerTextZh": "参照类似产品和市场，针对相关本地条件进行调整，并在获得实际数据后更新预测。"
+    },
+    {
+      "number": 17,
+      "question": "What is the main purpose of crossover analysis in a capacity decision?",
+      "options": {
+        "A": "To calculate the maximum technical output of each production system.",
+        "B": "To determine the demand ranges in which each alternative has the lowest total cost.",
+        "C": "To identify the alternative with the lowest fixed cost.",
+        "D": "To calculate the break-even point between revenue and total cost."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "To determine the demand ranges in which each alternative has the lowest total cost.",
+      "explanation": "比较不同成本曲线，找最优方案变化的产量区间。A 是产能测量；C 只看固定成本；D 属于盈亏平衡分析。",
+      "referenceQuestion": 29,
+      "questionZh": "交叉点分析在产能决策中的主要目的是什么？",
+      "optionsZh": {
+        "A": "计算各生产系统的最大技术产出。",
+        "B": "确定各方案分别具有最低总成本的需求区间。",
+        "C": "找出固定成本最低的方案。",
+        "D": "计算收入与总成本相等的盈亏平衡点。"
+      },
+      "answerTextZh": "确定各方案分别具有最低总成本的需求区间。"
+    },
+    {
+      "number": 18,
+      "question": "When determining the optimum operating size, which variable should be minimized?",
+      "options": {
+        "A": "Total cost.",
+        "B": "Fixed cost.",
+        "C": "Average unit cost.",
+        "D": "Variable cost per unit."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "Average unit cost.",
+      "explanation": "最佳运营规模对应最低平均单位成本。A 忽略产出数量，B、D 只考虑部分成本。",
+      "referenceQuestion": 30,
+      "questionZh": "确定最佳运营规模时，应使哪个变量最小化？",
+      "optionsZh": {
+        "A": "总成本。",
+        "B": "固定成本。",
+        "C": "平均单位成本。",
+        "D": "单位变动成本。"
+      },
+      "answerTextZh": "平均单位成本。"
+    },
+    {
+      "number": 19,
+      "question": "Which statement best describes a lag capacity strategy?",
+      "options": {
+        "A": "Capacity is added well before demand is expected to require it.",
+        "B": "Capacity is added only after demand reaches or exceeds existing capacity.",
+        "C": "Capacity always remains exactly equal to expected demand.",
+        "D": "One large capacity expansion is made at the beginning of the planning horizon."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "Capacity is added only after demand reaches or exceeds existing capacity.",
+      "explanation": "Lag 风险是供不应求、损失销量，优点是减少闲置。A、D 属于超前式 Lead；C 忽略需求不确定性。",
+      "referenceQuestion": 26,
+      "questionZh": "哪项表述最能描述滞后型产能策略？",
+      "optionsZh": {
+        "A": "远在预期需求需要之前就增加产能。",
+        "B": "仅在需求达到或超过现有产能后才增加产能。",
+        "C": "产能始终与预期需求完全相等。",
+        "D": "在规划期开始时一次性进行大规模产能扩张。"
+      },
+      "answerTextZh": "仅在需求达到或超过现有产能后才增加产能。"
+    },
+    {
+      "number": 20,
+      "question": "What does Expected Monetary Value (EMV) do in a decision tree?",
+      "options": {
+        "A": "It selects the alternative with the lowest fixed cost.",
+        "B": "It combines the probability and payoff of each possible outcome to calculate an expected value for each alternative.",
+        "C": "It eliminates uncertainty from the capacity decision.",
+        "D": "It identifies the maximum technical capacity of each alternative."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "It combines the probability and payoff of each possible outcome to calculate an expected value for each alternative.",
+      "explanation": "各结果的收益乘对应概率再求和。A、D 与期望收益无关；C 错在不确定性依然存在。",
+      "referenceQuestion": 31,
+      "questionZh": "期望货币价值（EMV）在决策树中起什么作用？",
+      "optionsZh": {
+        "A": "选择固定成本最低的方案。",
+        "B": "将每种可能结果的概率与收益相结合，计算各方案的期望值。",
+        "C": "消除产能决策中的不确定性。",
+        "D": "确定各方案的最大技术产能。"
+      },
+      "answerTextZh": "将每种可能结果的概率与收益相结合，计算各方案的期望值。"
+    },
+    {
+      "number": 21,
+      "question": "At the break-even point, which statement must be true?",
+      "options": {
+        "A": "Total revenue equals total variable cost.",
+        "B": "Fixed cost equals variable cost.",
+        "C": "Total revenue equals total cost.",
+        "D": "Contribution margin per unit equals zero."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "Total revenue equals total cost.",
+      "explanation": "保本时利润为0。A 忽略固定成本；B 不是保本条件；D 正常保本需单位贡献毛益为正以覆盖固定成本。",
+      "referenceQuestion": 32,
+      "questionZh": "在盈亏平衡点，必然满足哪项条件？",
+      "optionsZh": {
+        "A": "总收入等于总变动成本。",
+        "B": "固定成本等于变动成本。",
+        "C": "总收入等于总成本。",
+        "D": "单位贡献毛益等于零。"
+      },
+      "answerTextZh": "总收入等于总成本。"
+    },
+    {
+      "number": 22,
+      "question": "Why does the sales mix matter in multiproduct break-even analysis?",
+      "options": {
+        "A": "Because fixed costs must be divided equally among all products.",
+        "B": "Because each product must have the same contribution margin ratio.",
+        "C": "Because products may have different contribution margin ratios, so their relative share of sales affects the overall break-even point.",
+        "D": "Because every product must reach its individual break-even point at the same time."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "Because products may have different contribution margin ratios, so their relative share of sales affects the overall break-even point.",
+      "explanation": "以各产品销售额占比加权贡献毛益率；销售组合改变，加权比率及保本销售额随之改变。A、B、D 均非模型要求。",
+      "referenceQuestion": 33,
+      "questionZh": "为什么销售组合在多产品盈亏平衡分析中很重要？",
+      "optionsZh": {
+        "A": "因为固定成本必须在所有产品之间平均分配。",
+        "B": "因为每种产品必须具有相同的贡献毛益率。",
+        "C": "因为各产品的贡献毛益率可能不同，其销售额占比会影响整体盈亏平衡点。",
+        "D": "因为每种产品必须同时达到各自的盈亏平衡点。"
+      },
+      "answerTextZh": "因为各产品的贡献毛益率可能不同，其销售额占比会影响整体盈亏平衡点。"
+    },
+    {
+      "number": 23,
+      "question": "Two companies operate in the same industry. Why might they choose different locations for new production capacity?",
+      "options": {
+        "A": "Because companies in the same industry normally use completely different location factors.",
+        "B": "Because the cheapest location is always different for every company.",
+        "C": "Because they may consider similar factors but give them different importance according to their strategy and existing network.",
+        "D": "Because location decisions do not depend on customers or suppliers."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "Because they may consider similar factors but give them different importance according to their strategy and existing network.",
+      "explanation": "客户、供应商、现有设施和战略不同，因素重要性也不同。A、B 的绝对判断不成立；D 忽视供需网络。",
+      "referenceQuestion": 34,
+      "questionZh": "两家处于同一行业的公司，为什么会为新增产能选择不同地点？",
+      "optionsZh": {
+        "A": "因为同一行业的公司通常采用完全不同的选址因素。",
+        "B": "因为每家公司的最低成本地点总是不同。",
+        "C": "因为它们可能考虑相似因素，但会根据自身战略和现有网络赋予不同的重要性。",
+        "D": "因为选址决策不取决于顾客或供应商。"
+      },
+      "answerTextZh": "因为它们可能考虑相似因素，但会根据自身战略和现有网络赋予不同的重要性。"
+    },
+    {
+      "number": 24,
+      "question": "In Locational Cost-Volume Analysis, which location is generally more attractive at very high production volumes?",
+      "options": {
+        "A": "The location with the lowest fixed cost, regardless of variable cost.",
+        "B": "A location with a lower variable cost per unit may become more attractive even if its fixed cost is higher.",
+        "C": "The location with the highest fixed cost is always preferred.",
+        "D": "Production volume does not affect the preferred location."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "A location with a lower variable cost per unit may become more attractive even if its fixed cost is higher.",
+      "explanation": "高产量放大单位变动成本差异，可抵消高固定成本。A、C 仅看固定成本；D 忽略总成本随产量变化。",
+      "referenceQuestion": 36,
+      "questionZh": "在选址成本—产量分析中，产量很高时通常哪个地点更有吸引力？",
+      "optionsZh": {
+        "A": "无论变动成本如何，固定成本最低的地点。",
+        "B": "即使固定成本较高，单位变动成本较低的地点也可能更有吸引力。",
+        "C": "总是优先选择固定成本最高的地点。",
+        "D": "产量不会影响地点选择。"
+      },
+      "answerTextZh": "即使固定成本较高，单位变动成本较低的地点也可能更有吸引力。"
+    },
+    {
+      "number": 25,
+      "question": "Two crossover points divide production volume into three ranges. What does each range represent?",
+      "options": {
+        "A": "A range in which all locations have the same total cost.",
+        "B": "A range in which fixed costs do not matter.",
+        "C": "A range in which one location has the lowest total cost.",
+        "D": "A range in which the company must use more than one location."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "A range in which one location has the lowest total cost.",
+      "explanation": "有效交叉点是最优地点改变的位置，区间内部有一处成本最低。A 混淆交点与区间；B 仍需计固定成本；D 不意味着多地点使用。",
+      "referenceQuestion": 35,
+      "questionZh": "两个交叉点将产量划分为三个区间。每个区间代表什么？",
+      "optionsZh": {
+        "A": "所有地点总成本都相同的区间。",
+        "B": "固定成本无关紧要的区间。",
+        "C": "某一个地点具有最低总成本的区间。",
+        "D": "公司必须使用多个地点的区间。"
+      },
+      "answerTextZh": "某一个地点具有最低总成本的区间。"
+    },
+    {
+      "number": 26,
+      "question": "If the shipment volume associated with one market increases substantially while all other data remain unchanged, what should normally happen to the Center of Gravity?",
+      "options": {
+        "A": "It moves away from that market.",
+        "B": "It moves toward that market.",
+        "C": "It remains in exactly the same position.",
+        "D": "It automatically moves to the geometric center of all locations."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "It moves toward that market.",
+      "explanation": "运输量作为加权系数，权重增大使加权平均坐标向该点靠近。A 方向相反；C 不处理权重变化；D 忽略运输量。",
+      "referenceQuestion": 37,
+      "questionZh": "如果与某一市场相关的运输量大幅增加，而其他数据保持不变，重心通常应如何变化？",
+      "optionsZh": {
+        "A": "远离该市场。",
+        "B": "向该市场移动。",
+        "C": "保持在完全相同的位置。",
+        "D": "自动移动到所有地点的几何中心。"
+      },
+      "answerTextZh": "向该市场移动。"
+    },
+    {
+      "number": 27,
+      "question": "Which rule should be followed when constructing rating scales for a Factor Rating model?",
+      "options": {
+        "A": "Factors with greater importance should use a wider numerical scale.",
+        "B": "A higher score may mean “better” for some factors and “worse” for others.",
+        "C": "All factors should use a consistent scale range, and a higher score should always represent a more attractive result.",
+        "D": "Qualitative factors should not be converted into ratings."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "All factors should use a consistent scale range, and a higher score should always represent a more attractive result.",
+      "explanation": "应统一量程和优劣方向；重要性由权重表达。A 混淆权重与量程；B 造成方向不一致；D 定性因素可以评分。",
+      "referenceQuestion": 38,
+      "questionZh": "为因素评分模型构建评分量表时，应遵循哪项规则？",
+      "optionsZh": {
+        "A": "越重要的因素应使用越宽的数值量表。",
+        "B": "对某些因素，高分可表示“更好”；对其他因素，高分可表示“更差”。",
+        "C": "所有因素都应使用一致的量表范围，且高分始终代表更有吸引力的结果。",
+        "D": "不应将定性因素转换为评分。"
+      },
+      "answerTextZh": "所有因素都应使用一致的量表范围，且高分始终代表更有吸引力的结果。"
+    },
+    {
+      "number": 28,
+      "question": "In the Brown and Gibson model, which statement about objective factors is correct?",
+      "options": {
+        "A": "Every factor that can be expressed with a number is an objective factor.",
+        "B": "Objective factors are normally cost-related factors.",
+        "C": "Objective factors are the essential requirements that determine feasibility.",
+        "D": "Objective factors are qualitative preferences expressed on a numerical scale."
+      },
+      "unit": 2,
+      "answer": "B",
+      "answerText": "Objective factors are normally cost-related factors.",
+      "explanation": "可数字化不等于客观因素：模型中客观因素通常体现成本。A 混淆量化与成本属性；C 是关键因素；D 是主观因素。",
+      "referenceQuestion": 39,
+      "questionZh": "在布朗—吉布森模型中，关于客观因素，哪项表述正确？",
+      "optionsZh": {
+        "A": "任何能用数字表示的因素都是客观因素。",
+        "B": "客观因素通常是与成本相关的因素。",
+        "C": "客观因素是决定可行性的必要要求。",
+        "D": "客观因素是以数值量表表示的定性偏好。"
+      },
+      "answerTextZh": "客观因素通常是与成本相关的因素。"
+    },
+    {
+      "number": 29,
+      "question": "Location A has a higher OFI and a higher SFI than Location B. What can we conclude about Location B?",
+      "options": {
+        "A": "B will be preferred when k=0.5",
+        "B": "B will be preferred if enough importance is given to subjective factors.",
+        "C": "B cannot be preferred for any value of k between 0 and 1.",
+        "D": "We must always calculate a crossover between A and B before reaching a conclusion."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "B cannot be preferred for any value of k between 0 and 1.",
+      "explanation": "在两地均可行的前提下，A 在客观和主观指标都占优，任意非负加权都高于B。A、B 不可能逆转，D 无须计算交点。",
+      "referenceQuestion": 41,
+      "questionZh": "地点 A 的客观因素指数（OFI）和主观因素指数（SFI）均高于地点 B。关于地点 B，可以得出什么结论？",
+      "optionsZh": {
+        "A": "当 k=0.5 时，会优先选择 B。",
+        "B": "如果赋予主观因素足够高的重要性，会优先选择 B。",
+        "C": "对于 0 到 1 之间的任何 k 值，都不可能优先选择 B。",
+        "D": "在得出结论前，必须始终计算 A 与 B 之间的交叉点。"
+      },
+      "answerTextZh": "对于 0 到 1 之间的任何 k 值，都不可能优先选择 B。"
+    },
+    {
+      "number": 30,
+      "question": "When is a Brown and Gibson recommendation generally more sensitive to small changes in the data?",
+      "options": {
+        "A": "When k is exactly zero.",
+        "B": "When one location has the highest OFI and the highest SFI.",
+        "C": "When the current value of k is close to a crossover point between competing locations.",
+        "D": "When all critical factor measures are equal to one."
+      },
+      "unit": 2,
+      "answer": "C",
+      "answerText": "When the current value of k is close to a crossover point between competing locations.",
+      "explanation": "接近交点时两地LPI接近，成本、评分或权重小幅变化即可改变优选地点。A、D 本身不保证敏感性；B 通常使结论更稳健。",
+      "referenceQuestion": 42,
+      "questionZh": "何时布朗—吉布森模型的选址建议通常对数据的微小变化更敏感？",
+      "optionsZh": {
+        "A": "当 k 恰好为零时。",
+        "B": "当某地点同时具有最高的 OFI 和最高的 SFI 时。",
+        "C": "当当前 k 值接近竞争地点之间的交叉点时。",
+        "D": "当所有关键因素度量值都等于 1 时。"
+      },
+      "answerTextZh": "当当前 k 值接近竞争地点之间的交叉点时。"
+    },
+    {
+      "number": 31,
+      "question": "Which characteristic most clearly distinguishes a project from ongoing operations?",
+      "options": {
+        "A": "It always requires a large budget.",
+        "B": "It is temporary and has a specific objective.",
+        "C": "It always involves several departments.",
+        "D": "It produces only physical goods."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "It is temporary and has a specific objective.",
+      "explanation": "项目有明确开始和结束，并为特定目标而开展；日常运营持续重复。A、C 不是必要条件；D 项目也可交付服务或其他成果。",
+      "referenceQuestion": 46,
+      "questionZh": "哪项特征最能清楚地区分项目与持续运营？",
+      "optionsZh": {
+        "A": "项目总是需要大额预算。",
+        "B": "项目具有临时性，并有特定目标。",
+        "C": "项目总是涉及多个部门。",
+        "D": "项目只生产实体商品。"
+      },
+      "answerTextZh": "项目具有临时性，并有特定目标。"
+    },
+    {
+      "number": 32,
+      "question": "Which technique is mainly designed to handle uncertainty in activity durations?",
+      "options": {
+        "A": "EOQ",
+        "B": "CPM",
+        "C": "PERT",
+        "D": "Break-even analysis"
+      },
+      "unit": 3,
+      "answer": "C",
+      "answerText": "PERT",
+      "explanation": "PERT 使用乐观、最可能及悲观三个时间估计。B 主要用于确定性工期及工期—成本权衡；A 属库存，D 属产能与保本分析。",
+      "referenceQuestion": 49,
+      "questionZh": "哪种技术主要用于处理活动工期的不确定性？",
+      "optionsZh": {
+        "A": "经济订货批量（EOQ）",
+        "B": "关键路径法（CPM）",
+        "C": "计划评审技术（PERT）",
+        "D": "盈亏平衡分析"
+      },
+      "answerTextZh": "计划评审技术（PERT）"
+    },
+    {
+      "number": 33,
+      "question": "If activity D has two immediate predecessors, when can D begin?",
+      "options": {
+        "A": "As soon as either predecessor finishes.",
+        "B": "When the first predecessor starts.",
+        "C": "Only after both predecessors have been completed.",
+        "D": "At any time, provided enough resources are available."
+      },
+      "unit": 3,
+      "answer": "C",
+      "answerText": "Only after both predecessors have been completed.",
+      "explanation": "正推中取所有紧前活动最晚的EF作为D的ES。A、B、D 均无法保证全部先决条件已满足。",
+      "referenceQuestion": 52,
+      "questionZh": "如果活动 D 有两个紧前活动，D 何时可以开始？",
+      "optionsZh": {
+        "A": "任一紧前活动完成后即可开始。",
+        "B": "第一个紧前活动开始时。",
+        "C": "只有在两个紧前活动都完成后。",
+        "D": "只要资源充足，随时可以开始。"
+      },
+      "answerTextZh": "只有在两个紧前活动都完成后。"
+    },
+    {
+      "number": 34,
+      "question": "In an Activity-on-Node (AON) network, what do the nodes represent?",
+      "options": {
+        "A": "Activities",
+        "B": "Time periods",
+        "C": "Resources",
+        "D": "Project costs"
+      },
+      "unit": 3,
+      "answer": "A",
+      "answerText": "Activities",
+      "explanation": "AON 中节点是活动，箭头表示先后关系。B、C、D 可作为活动属性或参数，但不是节点含义。",
+      "referenceQuestion": 48,
+      "questionZh": "在单代号网络图（AON）中，节点代表什么？",
+      "optionsZh": {
+        "A": "活动",
+        "B": "时间段",
+        "C": "资源",
+        "D": "项目成本"
+      },
+      "answerTextZh": "活动"
+    },
+    {
+      "number": 35,
+      "question": "If activities B and C both have A as their only predecessor, can B and C be performed in parallel?",
+      "options": {
+        "A": "No, B must always be completed before C.",
+        "B": "Yes, once A has been completed.",
+        "C": "Yes, even before A has been completed.",
+        "D": "Only if B and C have the same duration."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "Yes, once A has been completed.",
+      "explanation": "B、C 均依赖 A，但相互无紧前约束。A 添加了不存在的先后关系；C 违反紧前条件；D 不需要时长相等。",
+      "referenceQuestion": 51,
+      "questionZh": "如果活动 B 和 C 都只有 A 这一个紧前活动，B 和 C 能否并行执行？",
+      "optionsZh": {
+        "A": "不能，B 必须始终在 C 之前完成。",
+        "B": "能，A 完成后即可并行。",
+        "C": "能，即使在 A 完成前也可以并行。",
+        "D": "只有 B 和 C 工期相同时才能并行。"
+      },
+      "answerTextZh": "能，A 完成后即可并行。"
+    },
+    {
+      "number": 36,
+      "question": "What does an immediate predecessor relationship tell us?",
+      "options": {
+        "A": "Which activity is the most expensive.",
+        "B": "Which activity has the longest duration.",
+        "C": "Which activity must be completed directly before another activity can begin.",
+        "D": "Which activities use the same resources."
+      },
+      "unit": 3,
+      "answer": "C",
+      "answerText": "Which activity must be completed directly before another activity can begin.",
+      "explanation": "紧前关系规定先后顺序，是画网络图的依据。A、B、D 分别涉及成本、时间与资源，均不能决定此关系。",
+      "referenceQuestion": 50,
+      "questionZh": "紧前关系说明了什么？",
+      "optionsZh": {
+        "A": "哪项活动成本最高。",
+        "B": "哪项活动工期最长。",
+        "C": "哪项活动必须直接在另一活动开始之前完成。",
+        "D": "哪些活动使用相同资源。"
+      },
+      "answerTextZh": "哪项活动必须直接在另一活动开始之前完成。"
+    },
+    {
+      "number": 37,
+      "question": "Why is project duration often shorter than the sum of all activity durations?",
+      "options": {
+        "A": "Because some activities can be performed in parallel.",
+        "B": "Because activity durations are ignored.",
+        "C": "Because only the first activity determines project duration.",
+        "D": "Because non-critical activities have zero duration."
+      },
+      "unit": 3,
+      "answer": "A",
+      "answerText": "Because some activities can be performed in parallel.",
+      "explanation": "不同分支可以并行，工期取最长路径。Milwaukee Paper 的工期15周，活动时长合计25周。B、C、D 都不符合网络时间计算规则。",
+      "referenceQuestion": 53,
+      "questionZh": "为什么项目工期通常短于所有活动工期之和？",
+      "optionsZh": {
+        "A": "因为某些活动可以并行执行。",
+        "B": "因为活动工期被忽略。",
+        "C": "因为只有第一项活动决定项目工期。",
+        "D": "因为非关键活动的工期为零。"
+      },
+      "answerTextZh": "因为某些活动可以并行执行。"
+    },
+    {
+      "number": 38,
+      "question": "What is a path in a project network?",
+      "options": {
+        "A": "A list of all project activities.",
+        "B": "A sequence of connected activities from the beginning to the end of the project.",
+        "C": "A group of activities with the same duration.",
+        "D": "A sequence containing only critical activities."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "A sequence of connected activities from the beginning to the end of the project.",
+      "explanation": "路径是从起点至终点相连接的活动序列。A 不代表连接顺序，C 与时长相等无关，D 仅描述可能的关键路径。",
+      "referenceQuestion": 47,
+      "questionZh": "项目网络中的路径是什么？",
+      "optionsZh": {
+        "A": "所有项目活动的清单。",
+        "B": "从项目起点到终点的一系列相互连接的活动。",
+        "C": "一组工期相同的活动。",
+        "D": "仅包含关键活动的序列。"
+      },
+      "answerTextZh": "从项目起点到终点的一系列相互连接的活动。"
+    },
+    {
+      "number": 39,
+      "question": "In PERT, which estimate receives the greatest weight when calculating expected activity time?",
+      "options": {
+        "A": "Optimistic time",
+        "B": "Most likely time",
+        "C": "Pessimistic time",
+        "D": "All three estimates receive equal weight"
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "Most likely time",
+      "explanation": "最可能时间m权重4，乐观a、悲观b权重各1。A、C 错把较低权重当最大，D 忽略PERT加权。",
+      "referenceQuestion": 56,
+      "questionZh": "在 PERT 中，计算活动期望工期时，哪个估计值的权重最大？",
+      "optionsZh": {
+        "A": "乐观时间",
+        "B": "最可能时间",
+        "C": "悲观时间",
+        "D": "三个估计值的权重相同"
+      },
+      "answerTextZh": "最可能时间"
+    },
+    {
+      "number": 40,
+      "question": "After replacing uncertain activity times with PERT expected times, what determines the critical path?",
+      "options": {
+        "A": "The path with the greatest number of activities.",
+        "B": "The path with the highest total expected duration.",
+        "C": "The path with the highest total variance.",
+        "D": "The path with the most expensive activities."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "The path with the highest total expected duration.",
+      "explanation": "用各活动期望时间作为网络时长，最长路径为关键路径。A、C、D 均不是工期决定标准。",
+      "referenceQuestion": 62,
+      "questionZh": "用 PERT 期望时间替代不确定的活动时间后，关键路径由什么决定？",
+      "optionsZh": {
+        "A": "活动数量最多的路径。",
+        "B": "总期望工期最长的路径。",
+        "C": "总方差最大的路径。",
+        "D": "活动成本最高的路径。"
+      },
+      "answerTextZh": "总期望工期最长的路径。"
+    },
+    {
+      "number": 41,
+      "question": "Why can a non-critical path with high variance still deserve managerial attention?",
+      "options": {
+        "A": "Because it always determines the expected project duration.",
+        "B": "Because high variability may cause it to become critical in practice.",
+        "C": "Because its activities must have zero slack.",
+        "D": "Because project variance is always calculated using all paths."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "Because high variability may cause it to become critical in practice.",
+      "explanation": "时差按期望时间计算，实际波动可能消耗掉时差。A、C 否定非关键的定义；D 课程常规PERT方差按关键路径计算。",
+      "referenceQuestion": 60,
+      "questionZh": "为什么方差较大的非关键路径仍值得管理者关注？",
+      "optionsZh": {
+        "A": "因为它总是决定项目的期望工期。",
+        "B": "因为较大的波动可能使其在实际执行中变为关键路径。",
+        "C": "因为其活动的时差必须为零。",
+        "D": "因为项目方差总是使用所有路径计算。"
+      },
+      "answerTextZh": "因为较大的波动可能使其在实际执行中变为关键路径。"
+    },
+    {
+      "number": 42,
+      "question": "What does crash cost per period measure?",
+      "options": {
+        "A": "The normal cost of completing an activity.",
+        "B": "The additional cost required to reduce an activity by one unit of time.",
+        "C": "The total cost of all critical activities.",
+        "D": "The cost of delaying the project by one period."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "The additional cost required to reduce an activity by one unit of time.",
+      "explanation": "用压缩费用与正常费用之差除以可缩短时间。A、C 是成本总量；D 是延期成本。",
+      "referenceQuestion": 64,
+      "questionZh": "单位时间赶工成本衡量什么？",
+      "optionsZh": {
+        "A": "正常完成活动的成本。",
+        "B": "将活动工期缩短一个时间单位所需的额外成本。",
+        "C": "所有关键活动的总成本。",
+        "D": "项目延期一个时间单位的成本。"
+      },
+      "answerTextZh": "将活动工期缩短一个时间单位所需的额外成本。"
+    },
+    {
+      "number": 43,
+      "question": "Suppose a non-critical activity has the lowest crash cost in the entire project. Should it automatically be crashed to reduce project duration?",
+      "options": {
+        "A": "Yes, because the cheapest activity should always be crashed first.",
+        "B": "Yes, provided its crash time is lower than its normal time.",
+        "C": "No, because shortening a non-critical activity usually does not reduce total project duration.",
+        "D": "No, because non-critical activities cannot be crashed."
+      },
+      "unit": 3,
+      "answer": "C",
+      "answerText": "No, because shortening a non-critical activity usually does not reduce total project duration.",
+      "explanation": "节省工期需要压缩当前关键路径。A、B 忽略关键路径；D 错在非关键活动也可能可压缩，只是此时不能使项目更早结束。",
+      "referenceQuestion": 65,
+      "questionZh": "假设某项非关键活动的赶工成本在整个项目中最低，是否应自动对其赶工以缩短项目工期？",
+      "optionsZh": {
+        "A": "是，因为应始终先压缩成本最低的活动。",
+        "B": "是，只要其赶工时间短于正常时间。",
+        "C": "否，因为缩短非关键活动通常不会缩短项目总工期。",
+        "D": "否，因为非关键活动不能赶工。"
+      },
+      "answerTextZh": "否，因为缩短非关键活动通常不会缩短项目总工期。"
+    },
+    {
+      "number": 44,
+      "question": "Why must the project network be recalculated after an activity is crashed?",
+      "options": {
+        "A": "Because every activity must receive a new normal cost.",
+        "B": "Because crashing may change activity durations and create new critical paths.",
+        "C": "Because all non-critical activities become critical after a crash.",
+        "D": "Because the project must always return to its original duration."
+      },
+      "unit": 3,
+      "answer": "B",
+      "answerText": "Because crashing may change activity durations and create new critical paths.",
+      "explanation": "重新计算路径长度及关键性；Milwaukee Paper 中压缩A之后B–D–G–H也成为关键路径。A、C、D 均不是必然结果。",
+      "referenceQuestion": 66,
+      "questionZh": "为什么一项活动赶工后必须重新计算项目网络？",
+      "optionsZh": {
+        "A": "因为每项活动都必须重新确定正常成本。",
+        "B": "因为赶工可能改变活动工期，并产生新的关键路径。",
+        "C": "因为赶工后所有非关键活动都会变为关键活动。",
+        "D": "因为项目必须始终恢复到原始工期。"
+      },
+      "answerTextZh": "因为赶工可能改变活动工期，并产生新的关键路径。"
+    },
+    {
+      "number": 45,
+      "question": "If a project has several critical paths, what is required to reduce total project duration by one period?",
+      "options": {
+        "A": "Crash any one activity in the project.",
+        "B": "Shorten only the cheapest critical path.",
+        "C": "Shorten all current critical paths, either through a common activity or an appropriate combination of activities.",
+        "D": "Crash only non-critical activities with positive slack."
+      },
+      "unit": 3,
+      "answer": "C",
+      "answerText": "Shorten all current critical paths, either through a common activity or an appropriate combination of activities.",
+      "explanation": "任何未缩短的当前关键路径仍决定原工期。A、B、D 均不能保证所有关键路径同时缩短。",
+      "referenceQuestion": 63,
+      "questionZh": "如果一个项目存在多条关键路径，要将项目总工期缩短一个时间单位，需要怎么做？",
+      "optionsZh": {
+        "A": "压缩项目中的任意一项活动。",
+        "B": "只缩短成本最低的关键路径。",
+        "C": "通过共同活动或适当的活动组合，缩短当前所有关键路径。",
+        "D": "只压缩具有正时差的非关键活动。"
+      },
+      "answerTextZh": "通过共同活动或适当的活动组合，缩短当前所有关键路径。"
+    },
+    {
+      "number": 46,
+      "question": "Which type of inventory consists of items that have entered production but are not yet finished?",
+      "options": {
+        "A": "Raw materials",
+        "B": "Work in process (WIP)",
+        "C": "MRO inventory",
+        "D": "Finished goods"
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "Work in process (WIP)",
+      "explanation": "关键词是已经进入生产且尚未完成。A 尚未进入生产；C 用于设备维护及运营通常不构成产品；D 已完成。",
+      "referenceQuestion": 75,
+      "questionZh": "哪类库存由已投入生产但尚未完工的物品构成？",
+      "optionsZh": {
+        "A": "原材料",
+        "B": "在制品（WIP）",
+        "C": "维护、维修与运营用品（MRO）库存",
+        "D": "产成品"
+      },
+      "answerTextZh": "在制品（WIP）"
+    },
+    {
+      "number": 47,
+      "question": "Which ABC class normally requires the closest control and most careful forecasting?",
+      "options": {
+        "A": "A items",
+        "B": "B items",
+        "C": "C items",
+        "D": "All classes require identical control"
+      },
+      "unit": 4,
+      "answer": "A",
+      "answerText": "A items",
+      "explanation": "A类物品数量通常少、年消耗金额占比大，管理失误的财务影响较大。B、C 管理强度通常较低；D 忽略重要性差异。",
+      "referenceQuestion": 76,
+      "questionZh": "ABC 分类中，哪一类通常需要最严格的控制和最细致的预测？",
+      "optionsZh": {
+        "A": "A 类物品",
+        "B": "B 类物品",
+        "C": "C 类物品",
+        "D": "所有类别都需要相同的控制"
+      },
+      "answerTextZh": "A 类物品"
+    },
+    {
+      "number": 48,
+      "question": "At the EOQ, what relationship holds between annual ordering cost and annual holding cost?",
+      "options": {
+        "A": "Ordering cost is greater than holding cost.",
+        "B": "Holding cost is greater than ordering cost.",
+        "C": "Annual ordering cost equals annual holding cost.",
+        "D": "Both costs are zero."
+      },
+      "unit": 4,
+      "answer": "C",
+      "answerText": "Annual ordering cost equals annual holding cost.",
+      "explanation": "在标准EOQ且无约束情形下，订货成本随Q增大而下降，持有成本随Q增大而上升；两项相等时相关成本最小。A、B 说明尚可调整批量；D 不成立。",
+      "referenceQuestion": 78,
+      "questionZh": "在经济订货批量（EOQ）下，年订货成本与年持有成本之间是什么关系？",
+      "optionsZh": {
+        "A": "订货成本大于持有成本。",
+        "B": "持有成本大于订货成本。",
+        "C": "年订货成本等于年持有成本。",
+        "D": "两项成本均为零。"
+      },
+      "answerTextZh": "年订货成本等于年持有成本。"
+    },
+    {
+      "number": 49,
+      "question": "If daily demand is constant, what two quantities determine the reorder point?",
+      "options": {
+        "A": "Unit price and ordering cost",
+        "B": "Daily demand and lead time",
+        "C": "Annual demand and holding cost",
+        "D": "EOQ and safety stock only"
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "Daily demand and lead time",
+      "explanation": "确定情形下ROP=日需求×提前期。A、C 影响订货量或成本；D 忽略提前期需求，安全库存在不确定时才需要。",
+      "referenceQuestion": 79,
+      "questionZh": "如果每日需求恒定，再订货点由哪两个量决定？",
+      "optionsZh": {
+        "A": "单价和订货成本",
+        "B": "每日需求和提前期",
+        "C": "年需求和持有成本",
+        "D": "仅 EOQ 和安全库存"
+      },
+      "answerTextZh": "每日需求和提前期"
+    },
+    {
+      "number": 50,
+      "question": "Why does ordering too little usually increase annual ordering cost?",
+      "options": {
+        "A": "Because each unit becomes more expensive to hold.",
+        "B": "Because the firm must place more orders during the year.",
+        "C": "Because demand automatically increases.",
+        "D": "Because lead time becomes longer."
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "Because the firm must place more orders during the year.",
+      "explanation": "年订货成本为年需求除以订货批量乘单次订货费；同年需求下，小批量意味着订货次数增加。A 错在单位持有成本不随批量自动变化；C、D 无此必然关系。",
+      "referenceQuestion": 77,
+      "questionZh": "为什么订货批量过小通常会增加年订货成本？",
+      "optionsZh": {
+        "A": "因为每单位产品的持有成本会提高。",
+        "B": "因为企业年内必须下达更多订单。",
+        "C": "因为需求会自动增加。",
+        "D": "因为提前期会变长。"
+      },
+      "answerTextZh": "因为企业年内必须下达更多订单。"
+    },
+    {
+      "number": 51,
+      "question": "If an EOQ is not feasible for a discount tier, which quantity should be evaluated for that tier?",
+      "options": {
+        "A": "Zero units",
+        "B": "The EOQ from the previous price tier",
+        "C": "The minimum quantity required to qualify for that discount tier",
+        "D": "The annual demand"
+      },
+      "unit": 4,
+      "answer": "C",
+      "answerText": "The minimum quantity required to qualify for that discount tier",
+      "explanation": "课程题指EOQ低于该折扣档下限时，取可享该价格的最小批量（例题2为201件）。A 无法供货；B 未必满足该档；D 通常不是最优候选批量。",
+      "referenceQuestion": 86,
+      "questionZh": "如果 EOQ 不适用于某个折扣档，应评估该档的哪个订货量？",
+      "optionsZh": {
+        "A": "订货量为零",
+        "B": "上一价格档的 EOQ",
+        "C": "享受该折扣档价格所需的最低订货量",
+        "D": "年需求量"
+      },
+      "answerTextZh": "享受该折扣档价格所需的最低订货量"
+    },
+    {
+      "number": 52,
+      "question": "Why is maximum inventory lower than Q in the EPQ model?",
+      "options": {
+        "A": "Because some units are defective.",
+        "B": "Because demand continues while the item is being produced.",
+        "C": "Because all inventory arrives at once.",
+        "D": "Because the holding cost is ignored."
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "Because demand continues while the item is being produced.",
+      "explanation": "生产期间同时消耗，库存仅按净速率p−d增加。A 不在标准模型假设中；C 描述EOQ；D EPQ仍计持有成本。",
+      "referenceQuestion": 81,
+      "questionZh": "为什么在经济生产批量（EPQ）模型中，最大库存低于 Q？",
+      "optionsZh": {
+        "A": "因为部分产品存在缺陷。",
+        "B": "因为产品生产期间需求仍在持续。",
+        "C": "因为所有库存一次性到货。",
+        "D": "因为忽略了持有成本。"
+      },
+      "answerTextZh": "因为产品生产期间需求仍在持续。"
+    },
+    {
+      "number": 53,
+      "question": "What must be true about production rate p relative to demand rate d in EPQ?",
+      "options": {
+        "A": "p < d",
+        "B": "p = d",
+        "C": "p > d",
+        "D": "There is no relationship between p and d."
+      },
+      "unit": 4,
+      "answer": "C",
+      "answerText": "p > d",
+      "explanation": "仅p>d时库存能在生产期以p−d累积，以满足停产期需求。A 无法积累；B 全部即时消耗；D 忽略基本可行性条件。",
+      "referenceQuestion": 82,
+      "questionZh": "在 EPQ 中，生产率 p 相对于需求率 d 必须满足什么条件？",
+      "optionsZh": {
+        "A": "p < d",
+        "B": "p = d",
+        "C": "p > d",
+        "D": "p 与 d 之间没有关系。"
+      },
+      "answerTextZh": "p > d"
+    },
+    {
+      "number": 54,
+      "question": "In EPQ, how is maximum inventory affected when demand continues during production?",
+      "options": {
+        "A": "It becomes equal to Q.",
+        "B": "It becomes greater than Q.",
+        "C": "It is reduced to Q(1 − d/p).",
+        "D": "It becomes zero regardless of Q."
+      },
+      "unit": 4,
+      "answer": "C",
+      "answerText": "It is reduced to Q(1 − d/p).",
+      "explanation": "生产期间部分产量已被消耗，最大库存为Q(1−d/p)，平均库存为该值的一半。A 是整批到货情形；B、D 不满足标准EPQ条件。",
+      "referenceQuestion": 83,
+      "questionZh": "在 EPQ 中，生产期间需求持续存在时，最大库存会受到怎样的影响？",
+      "optionsZh": {
+        "A": "等于 Q。",
+        "B": "大于 Q。",
+        "C": "降低为 Q(1 − d/p)。",
+        "D": "无论 Q 为多少都等于零。"
+      },
+      "answerTextZh": "降低为 Q(1 − d/p)。"
+    },
+    {
+      "number": 55,
+      "question": "Does the lowest unit purchase price necessarily minimize total annual inventory cost?",
+      "options": {
+        "A": "Yes, always.",
+        "B": "No, because ordering and holding costs must also be considered.",
+        "C": "Yes, provided annual demand is known.",
+        "D": "No, because purchase cost is never relevant."
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "No, because ordering and holding costs must also be considered.",
+      "explanation": "低价往往需要较大批量，提高持有成本；必须比较采购、订货和持有总成本。A、C 忽略其他成本；D 错在折扣时采购成本很重要。",
+      "referenceQuestion": 85,
+      "questionZh": "最低的单位采购价格是否一定能使年度库存总成本最低？",
+      "optionsZh": {
+        "A": "是，始终如此。",
+        "B": "否，因为还必须考虑订货成本和持有成本。",
+        "C": "是，只要已知年需求量。",
+        "D": "否，因为采购成本始终无关紧要。"
+      },
+      "answerTextZh": "否，因为还必须考虑订货成本和持有成本。"
+    },
+    {
+      "number": 56,
+      "question": "What two annual cost components are balanced in the economic safety-stock approach?",
+      "options": {
+        "A": "Purchase cost and setup cost",
+        "B": "Transportation cost and purchase cost",
+        "C": "Expected annual stockout cost and annual holding cost of additional safety stock",
+        "D": "Labor cost and capital cost"
+      },
+      "unit": 4,
+      "answer": "C",
+      "answerText": "Expected annual stockout cost and annual holding cost of additional safety stock",
+      "explanation": "增加SS令期望缺货减少、持有费增加；选择两项之和最低的SS。A、B、D 均不反映该权衡。",
+      "referenceQuestion": 91,
+      "questionZh": "安全库存的经济性方法权衡哪两项年度成本？",
+      "optionsZh": {
+        "A": "采购成本与生产准备成本",
+        "B": "运输成本与采购成本",
+        "C": "预期年缺货成本与新增安全库存的年持有成本",
+        "D": "人工成本与资本成本"
+      },
+      "answerTextZh": "预期年缺货成本与新增安全库存的年持有成本"
+    },
+    {
+      "number": 57,
+      "question": "When should the service-level approach be preferred to the economic approach?",
+      "options": {
+        "A": "When stockout cost is difficult to estimate and management specifies a target service level.",
+        "B": "When demand and lead time are both perfectly known.",
+        "C": "When purchase price is zero.",
+        "D": "Only when no safety stock is allowed."
+      },
+      "unit": 4,
+      "answer": "A",
+      "answerText": "When stockout cost is difficult to estimate and management specifies a target service level.",
+      "explanation": "难以量化缺货成本则按目标服务水平确定SS。B 无不确定则通常无需SS；C 单价为零不是判断依据；D 服务水平法往往正用于求SS。",
+      "referenceQuestion": 94,
+      "questionZh": "何时应优先采用服务水平法，而不是经济性方法？",
+      "optionsZh": {
+        "A": "缺货成本难以估计，且管理层规定了目标服务水平时。",
+        "B": "需求和提前期都已完全确定时。",
+        "C": "采购价格为零时。",
+        "D": "只有不允许设置安全库存时。"
+      },
+      "answerTextZh": "缺货成本难以估计，且管理层规定了目标服务水平时。"
+    },
+    {
+      "number": 58,
+      "question": "Which model is appropriate when replenishment is gradual because the firm produces the item itself?",
+      "options": {
+        "A": "Basic EOQ",
+        "B": "EPQ",
+        "C": "Reorder point only",
+        "D": "ABC analysis"
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "EPQ",
+      "explanation": "EPQ用于边生产边消耗的渐进补货；A 假设整批到货；C 回答何时订货；D 是库存分类。",
+      "referenceQuestion": 88,
+      "questionZh": "企业自行生产某物品，补货逐渐进行时，应采用哪种模型？",
+      "optionsZh": {
+        "A": "基本 EOQ",
+        "B": "EPQ",
+        "C": "仅再订货点",
+        "D": "ABC 分析"
+      },
+      "answerTextZh": "EPQ"
+    },
+    {
+      "number": 59,
+      "question": "Which statement best distinguishes EOQ, EPQ and ROP?",
+      "options": {
+        "A": "EOQ and EPQ determine when to reorder, while ROP determines how much to order.",
+        "B": "EOQ determines an optimal order quantity with instantaneous replenishment; EPQ determines an optimal production lot with gradual replenishment; ROP determines when to reorder.",
+        "C": "EOQ is used only for uncertain demand, EPQ only for services, and ROP only for quantity discounts.",
+        "D": "EOQ, EPQ and ROP are three names for the same decision."
+      },
+      "unit": 4,
+      "answer": "B",
+      "answerText": "EOQ determines an optimal order quantity with instantaneous replenishment; EPQ determines an optimal production lot with gradual replenishment; ROP determines when to reorder.",
+      "explanation": "前两者回答补多少，ROP回答何时补。A 把二者颠倒；C 错误限制适用场景；D 混淆不同决策。",
+      "referenceQuestion": 89,
+      "questionZh": "哪项表述最能区分 EOQ、EPQ 和 ROP？",
+      "optionsZh": {
+        "A": "EOQ 和 EPQ 决定何时再订货，而 ROP 决定订货多少。",
+        "B": "EOQ 在瞬时补货条件下确定最佳订货量；EPQ 在渐进补货条件下确定最佳生产批量；ROP 决定何时再订货。",
+        "C": "EOQ 仅用于不确定需求，EPQ 仅用于服务，ROP 仅用于数量折扣。",
+        "D": "EOQ、EPQ 和 ROP 是同一决策的三种名称。"
+      },
+      "answerTextZh": "EOQ 在瞬时补货条件下确定最佳订货量；EPQ 在渐进补货条件下确定最佳生产批量；ROP 决定何时再订货。"
+    }
+  ]
+}

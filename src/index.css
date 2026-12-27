@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primitive palette */
+    --ink-900: oklch(0.27 0.025 220);
+    --ink-650: oklch(0.46 0.018 210);
+    --paper-50: oklch(0.978 0.006 180);
+    --paper-100: oklch(0.952 0.009 180);
+    --pine-700: oklch(0.43 0.065 180);
+    --pine-600: oklch(0.49 0.07 180);
+    --pine-100: oklch(0.93 0.025 180);
+    --moss-700: oklch(0.43 0.075 150);
+    --moss-100: oklch(0.94 0.028 150);
+    --clay-700: oklch(0.48 0.13 25);
+    --clay-100: oklch(0.95 0.025 25);
+    --line-200: oklch(0.88 0.012 190);
+
+    /* Semantic tokens */
+    --surface-page: var(--paper-50);
+    --surface-raised: oklch(0.995 0.003 180);
+    --surface-subtle: var(--paper-100);
+    --text-primary: var(--ink-900);
+    --text-secondary: var(--ink-650);
+    --accent-primary: var(--pine-600);
+    --accent-strong: var(--pine-700);
+    --accent-soft: var(--pine-100);
+    --border-default: var(--line-200);
+    --success-primary: var(--moss-700);
+    --success-soft: var(--moss-100);
+    --danger-primary: var(--clay-700);
+    --danger-soft: var(--clay-100);
+
+    /* Component tokens */
+    --button-primary-bg: var(--accent-primary);
+    --button-primary-text: oklch(0.985 0.004 180);
+    --question-font: "Iowan Old Style", "Palatino Linotype", "Noto Serif SC", "Songti SC", serif;
+    --interface-font: "Trebuchet MS", "Avenir Next", "Microsoft YaHei", "PingFang SC", sans-serif;
+    --radius: 0.75rem;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border-default);
+  }
+
+  html {
+    background: var(--surface-page);
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    background: var(--surface-page);
+    color: var(--text-primary);
+    font-family: var(--interface-font);
+    font-size: 16px;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  summary {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  button:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid oklch(0.65 0.09 180 / 0.45);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--text-primary);
+  }
+}
